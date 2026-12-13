@@ -1,0 +1,61 @@
+product,rating,recommend,pigment,blend,longevity,shade
+rare,5,yes,,,,1
+rare,5,yes,,,1,
+rare,5,yes,,,,
+rare,4,yes,-1,,,
+rare,1,not shown,,,,-1
+rare,2,not shown,-1,,-1,
+rare,5,yes,1,1,,1
+rare,5,yes,,,,1
+rare,5,yes,1,1,,
+rare,5,yes,1,1,1,1
+rare,1,not shown,,-1,-1,
+rare,5,yes,1,,,1
+rare,5,yes,,,,
+rare,5,yes,1,,1,
+rare,5,yes,,,,1
+rare,3,not shown,,,,
+rare,5,yes,,,,1
+rare,5,yes,1,1,,1
+rare,3,not shown,,,-1,
+rare,5,yes,1,,,
+rare,5,yes,,,,1
+rare,5,yes,,,,1
+rare,4,yes,,,,
+rare,2,not shown,,,,1
+rare,5,yes,,,,1
+rare,5,yes,,,1,1
+rare,5,yes,,,,1
+rare,5,yes,,,,1
+rare,5,yes,,,,1
+rare,4,yes,,,,
+rhode,5,yes,1,,,
+rhode,5,yes,,,,
+rhode,4,yes,,1,,-1
+rhode,1,not shown,,1,-1,
+rhode,5,yes,1,1,,
+rhode,5,yes,,,,
+rhode,5,yes,,1,,
+rhode,5,yes,,1,1,1
+rhode,2,not shown,1,,,
+rhode,5,yes,,1,,1
+rhode,5,yes,,,,
+rhode,3,not shown,,,,1
+rhode,3,yes,,-1,,
+rhode,3,not shown,,1,-1,1
+rhode,4,yes,,,1,1
+rhode,5,yes,,,,
+rhode,2,not shown,,-1,,
+rhode,5,yes,,1,,1
+rhode,5,yes,,1,,1
+rhode,1,not shown,,,,1
+rhode,5,yes,,1,,
+rhode,5,yes,,1,,1
+rhode,4,yes,,1,,
+rhode,5,yes,,1,,
+rhode,2,not shown,,,-1,1
+rhode,5,yes,,1,,1
+rhode,3,not shown,-1,,-1,1
+rhode,1,not shown,-1,,-1,
+rhode,1,not shown,,,,
+rhode,1,not shown,,,,-1
